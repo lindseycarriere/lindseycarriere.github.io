@@ -30,7 +30,7 @@ about:
   button:
     enable: false
     label: 'DOWNLOAD MY RESUME'
-    link: # Consider adding a resume link, preferrably behind some kind of captcha first.
+    link: # Consider adding a resume link, preferably behind some kind of captcha first.
     icon: 'fa-download'
 
 ########################### Experience ###########################
@@ -38,6 +38,20 @@ experience:
   enable: true
   title: 'EXPERIENCE'
   experience_list:
+
+    - name: Staff Software Developer
+      company: LINK Investment Management
+      duration: 'Apr 2026 - Nov 2026'
+      content: |
+        - Re-architected core investment trading workflows iteratively to streamline order execution and internal settlement, reducing market fee exposure, minimizing manual steps for portfolio managers, and keeping member accounts fully invested.
+        - Led technical discovery and story mapping across domains like trading, client system integrations, and member contribution workflows, aligning operational and engineering stakeholders on requirements, phased rollouts, and user experience improvements.
+        - Improved architectural clarity and stakeholder alignment across compressed timelines by producing as-is and to-be diagrams, data model updates, and design decision records while participating in cross-domain design reviews and technical hiring.
+        - Accelerated engineering velocity and reduced technical debt by building a shared Claude AI skill to aid in feature toggle rollouts, improve lifecycle visibility and cleanup across multiple environments, alongside expanding onboarding documentation and mentoring senior engineers.
+        - Led an iterative Spring Boot 4.0 upgrade across Spring 7, Hibernate 7, and Jackson 3 via trunk-based development to eliminate critical CVEs, while hardening authorization controls and auditability for sensitive administrative workflows.
+        - Engineered automated unit, integration and functional test suites using TDD to improve reliability and maintainability of portfolio rebalancing, fee calculations, authorization rules, and concurrent trading features.
+        - Strengthened operational readiness and observability by implementing infrastructure CIDR filtering to accurately capture client IP addresses in backend logs, participating in incident tabletop exercises, and maintaining runbooks as well as RBAC documentation.
+        - Triaged and resolved urgent production support issues frequently within a 24-hour turnaround using production data and log analysis, delivering urgent improvements in areas such as trade validation and access controls.
+
     - name: Senior Staff Software Developer
       company: Benevity
       duration: 'Jun 2024 - Dec 2025'
@@ -52,7 +66,6 @@ experience:
         - Recognized for being a strategic technical leader able to switch between high level architecture while conveying direction through tactical story refinement and code reviews, completing 90%+ of epics on time.
         - Significantly improved service discoverability and developer experience by technically directing a contractor team creating an internal developer portal with Backstage, integrating its scaffolding with service templates.
         - Implemented a next-generation API platform dashboard in Google Cloud, expediting anomaly triage in time for peak Giving Tuesday traffic levels.
-
 
     - name: Staff Software Developer
       company: Benevity
@@ -143,19 +156,22 @@ skill:
       percentage: '90%'
 
     - name: 'Front-End Development'
-      percentage: '40%'
+      percentage: '60%'
 
     - name: 'System Architecture'
       percentage: '90%'
 
     - name: 'AI Augmented SDLC'
-      percentage: '65%'
+      percentage: '85%'
 
     - name: 'Amazon Web Services (AWS)'
       percentage: '95%'
 
     - name: 'Google Cloud Platform (GCP)'
       percentage: '30%'
+
+    - name: 'Test Automation & TDD'
+      percentage: '85%'
 
     - name: 'Java / Spring / Spring Boot'
       percentage: '95%'
@@ -176,13 +192,16 @@ skill:
       percentage: '90%'
 
     - name: 'Event-Driven Architecture'
+      percentage: '80%'
+
+    - name: 'Production System Operations & Observability'
       percentage: '85%'
 
     - name: 'Serverless Computing'
       percentage: '80%'
 
-    - name: 'CICD & Docker Implemention'
-      percentage: '80%'
+    - name: 'CICD & Docker Implementation'
+      percentage: '85%'
 
     - name: 'Technical Leadership & Roadmapping'
       percentage: '90%'
