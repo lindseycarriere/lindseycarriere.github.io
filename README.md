@@ -20,6 +20,11 @@ brew install hugo
 sudo apt install hugo
 ```
 
+Note: `apt` often packages an older version of Hugo. To install a specific version matching [CI](.github/workflows/hugo.yaml) (e.g. `0.154.4`), use the helper script:
+```bash
+./scripts/linux/install_hugo.sh 0.154.4
+```
+
 **Or** download the binary for your OS from [Hugo releases](https://github.com/gohugoio/hugo/releases).
 
 Check the install:
