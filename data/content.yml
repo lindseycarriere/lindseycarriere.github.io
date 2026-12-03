@@ -267,6 +267,7 @@ portfolio:
         - Continuous integration pipeline using Github Actions
 
     - name: This Portfolio Site
+      hover_label: "This Portfolio Site"
       image: 'images/stock-photos/portfolio-laptop.png'
       url: https://github.com/lindseycarriere/lindseycarriere.github.io
       description: |

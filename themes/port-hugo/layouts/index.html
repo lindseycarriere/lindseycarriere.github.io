@@ -131,6 +131,7 @@
             data-largesrc="{{ $big_image.RelPermalink }}"
             data-title="{{ .name }}"
             data-buttontext="SEE PROJECT"
+            {{ with .hover_label }}data-hover-label="{{ . }}"{{ end }}
           >
             <img
               src="{{ $sm_image.RelPermalink }}"
